@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stefan Indic — ML Engineer & Applied AI</title>
+<title>Stefan Indic — LLM Inference Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -342,10 +342,10 @@
   <ul class="nav-links">
     <li><a href="#digital-stefan">Ask AI</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#research">Research</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#blog">Writing</a></li>
+    <li><a href="#research">Research</a></li>
     <li><a href="#videos">Lectures</a></li>
+    <li><a href="#blog">Writing</a></li>
     <li><a href="#resume">Resume</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -356,26 +356,20 @@
      ═══════════════════════════════════════════ -->
 <section id="hero">
   <div class="container">
-    <p class="hero-eyebrow">Seattle, WA · ML/AI Engineer · Open to work</p>
+    <p class="hero-eyebrow">Seattle, WA · LLM Inference Engineer · Open to work</p>
 
     <h1 class="hero-name">Stefan<br><em>Indic</em></h1>
 
     <p class="hero-bio">
-      I build production ML and agentic systems. I've built an <strong>eval-driven LangGraph support agent</strong>,
-      <strong>fine-tuned a 7B LLM with QLoRA</strong>, optimized
-      <strong>CUDA kernels to 44% of cuBLAS performance</strong>, architected an
-      <strong>end-to-end ML pipeline for a $15M utility portfolio</strong>, and achieved
-      <strong>5× training throughput</strong> on distributed A100s for GPT-2 training. M.S. Data Science,
-      Seattle University, June 2026.
+      I study how large language models execute on hardware and build systems to make inference faster and more efficient.
+      My work spans E2E benchmarking, GPU profiling, custom kernels, KV cache optimization, and inference serving.
     </p>
 
     <div class="role-pills">
-      <span class="role-pill">Agentic Systems</span>
-      <span class="role-pill">LLM Fine-tuning</span>
-      <span class="role-pill">MLOps</span>
-      <span class="role-pill">Distributed Training</span>
-      <span class="role-pill">RAG Systems</span>
-      <span class="role-pill">Experimentation</span>
+      <span class="role-pill">Inference</span>
+      <span class="role-pill">Optimization</span>
+      <span class="role-pill">Profiling</span>
+      <span class="role-pill">ML Systems</span>
     </div>
 
     <div class="hero-links">
@@ -424,105 +418,36 @@
     <div class="about-grid">
       <div>
         <div class="about-text">
-
           <div class="about-block">
-            <p class="about-mini-label">What I build</p>
-            <p>
-              I turn raw, messy data into production ML systems that teams can trust and maintain.
-              My work spans the full lifecycle: ingestion pipelines, feature engineering, model training,
-              interpretable output, and deployment with monitoring. I care about making systems
-              reusable — not just notebooks that run once.
-            </p>
-            <p>
-              Recent work includes an end-to-end ML pipeline for Tacoma Power (SharePoint ingestion → 
-              Data Preparation + Cleaning → NLP extraction → XGBoost + SHAP → Snowflake → Tableau), 
-              a fine-tuned 7B LLM deployed on serverless GPU, and a distributed GPT-2 training setup 
-              achieving 5× throughput on A100s.
-            </p>
+            <p>I’m Stefan, a Seattle-based engineer with a background in data science, philosophy, and psychology.</p>
+            <p>I approach engineering with a scientific mindset: define the problem precisely, question assumptions, establish a baseline, and let empirical evidence guide decisions. I’m particularly interested in understanding why systems behave the way they do, rather than simply making them work.</p>
+            <p>In inference engineering, this means benchmarking the full request path, identifying bottlenecks through profiling, and isolating individual changes to understand their impact on throughput, tail latency, and resource utilization.</p>
           </div>
-
-          <div class="about-block">
-            <p class="about-mini-label">ML depth</p>
-            <p>
-              I'm especially interested in how models actually work — not just whether they do.
-              That means mechanistic interpretability, knowledge distillation, and rigorous evaluation:
-              asking what signal a model is using, what behavior is being transferred, and whether
-              results are actually reliable.
-            </p>
-            <p>
-              I've done RLHF evaluation work for frontier LLM datasets at DataAnnotation, and I hold
-              a philosophy degree with distinction — which means I can spot a bad causal claim faster
-              than most engineers, and design experiments that actually isolate what they claim to test.
-            </p>
-          </div>
-
-          <div class="about-block">
-            <p class="about-mini-label">Looking for</p>
-            <p>
-              Full-time MLE, DS, or applied AI roles in the US or remote. I work best where
-              real data problems meet production constraints — teams where rigor matters as much as speed.
-            </p>
-          </div>
-
         </div>
 
         <div class="skills-list">
           <span class="skill-tag">Python</span>
           <span class="skill-tag">PyTorch</span>
           <span class="skill-tag">CUDA/C++</span>
-          <span class="skill-tag">SQL</span>
-          <span class="skill-tag">R</span>
-          <span class="skill-tag">Linux</span>
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">scikit-learn</span>
-          <span class="skill-tag">NLP</span>
-          <span class="skill-tag">Snowflake</span>
-          <span class="skill-tag">AWS</span>
-          <span class="skill-tag">FastAPI</span>
-          <span class="skill-tag">MLflow</span>
-          <span class="skill-tag">Prefect</span>
-          <span class="skill-tag">Docker</span>
-          <span class="skill-tag">CI/CD</span>
-          <span class="skill-tag">Hadoop</span>
-          <span class="skill-tag">Spark</span>
-          <span class="skill-tag">RAG</span>
-          <span class="skill-tag">LangGraph</span>
-          <span class="skill-tag">QLoRA</span>
+          <span class="skill-tag">Triton</span>
+          <span class="skill-tag">PyTorch Profiler</span>
+          <span class="skill-tag">Nsight</span>
         </div>
       </div>
 
       <div class="sidebar">
         <div class="stat-card">
-          <div class="stat-number">$15M</div>
-          <div class="stat-label">Utility portfolio operationalized for ML + analytics</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">43%</div>
-          <div class="stat-label">Of infrastructure rejections traced to pole-top deterioration</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">~80%</div>
-          <div class="stat-label">Reduction in manual pipeline upkeep via LangGraph auditing</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">5×</div>
-          <div class="stat-label">Training throughput on A100s via FlashAttention + bfloat16 + fused AdamW</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">41→97%</div>
-          <div class="stat-label">GPU utilization from profiling + kernel optimization</div>
+          <a class="stat-number" href="https://www.tensortonic.com/profile/stefanindic" target="_blank" rel="noopener noreferrer">Top 50</a>
+          <div class="stat-label">TensorTonic global ranking · 150+ technical problems solved</div>
         </div>
         <div class="info-card">
           <span>Research interests</span>
-          Knowledge Distillation · Mechanistic Interpretability
+          Inference Optimization · Transformer Internals
         </div>
         <div class="info-card">
           <span>Education</span>
-          M.S. Data Science · Seattle University, June 2026
-        </div>
-        <div class="info-card">
-          <span>Previously</span>
-          B.A. Philosophy with Distinction · UBC
+          <div>M.S. Data Science · Seattle University, June 2026</div>
+          <div>B.A. Philosophy with Distinction · UBC</div>
         </div>
       </div>
     </div>
@@ -530,55 +455,84 @@
 </section>
 
 <!-- ═══════════════════════════════════
-     RESEARCH + PROJECTS
+     PROJECTS + RESEARCH
      ═══════════════════════════════════ -->
-<!-- RESEARCH -->
-<section id="research">
-  <div class="container">
-    <p class="section-label">Research</p>
-    <p class="research-intro">
-      Two independent research threads around small language models: one studies optimization priors and teacher-derived structure, while the other probes how model behavior depends on input context and dependency patterns.
-    </p>
-    <div class="research-grid">
-
-      <a href="https://github.com/stefanind/research-optimization-priors" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">Optimization Priors for Small Language Models</div>
-          <span class="project-lang">PyTorch / Distillation</span>
-        </div>
-        <div class="project-desc">
-          Experiments on teacher- and data-derived priors for transformer training: data statistics, weight and subspace initialization, hidden-state geometry, transformation matching, and logit distillation.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">Teacher-assisted optimization</span>
-          <span class="project-highlight">Knowledge distillation</span>
-          <span class="project-highlight">Small-model training dynamics</span>
-        </div>
-      </a>
-
-      <a href="https://github.com/stefanind/research-input-dependence" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">Input Dependence in Language Models</div>
-          <span class="project-lang">Interpretability / Transformers</span>
-        </div>
-        <div class="project-desc">
-          Research project probing how transformer representations and outputs change with input structure, context, and dependence patterns, aimed at finding better interpretability and distillation signals.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">Input sensitivity</span>
-          <span class="project-highlight">Mechanistic interpretability</span>
-          <span class="project-highlight">Active research</span>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
 <section id="projects">
   <div class="container">
     <p class="section-label">Projects</p>
     <div class="projects-grid">
+
+      <a href="https://github.com/stefanind/llm-inference-02-inference-server" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">nano-vLLM Inference Server</div>
+          <span class="project-lang">PyTorch · FastAPI</span>
+        </div>
+        <div class="project-desc">
+          Built an asynchronous Qwen3-4B inference server with continuous batching, chunked prefill, decode-first scheduling, and admission based on the KV cache budget.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">58 → 165 output tokens/s (2.84× median throughput)</span>
+          <span class="project-highlight">64.7% lower P95 request latency</span>
+          <span class="project-highlight">Burst of 20 simultaneous requests on one RTX 3090</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/stefanind/llm-inference-03-quantization" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">Inference Weight Quantization</div>
+          <span class="project-lang">PyTorch · TorchAO</span>
+        </div>
+        <div class="project-desc">
+          Benchmarked seven quantized Qwen2.5-0.5B variants against BF16 across four workloads. Implemented GPTQ and used the PyTorch profiler to verify TorchAO’s tiled INT4 kernel.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">27–40% higher decode throughput vs. manual packed INT4</span>
+          <span class="project-highlight">GPTQ perplexity: 19.21 → 15.61 at the same 441 MiB</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/stefanind/llm-inference-04-kv-cache-eviction-policies" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">KV Cache Eviction Policies</div>
+          <span class="project-lang">PyTorch</span>
+        </div>
+        <div class="project-desc">
+          Implemented eight cache strategies, including heavy-hitter scoring, recency reservations, and per-head token selection. Measured retained attention and memory on synthetic traces.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">95% vs. 40% future attention mass at a six-token budget</span>
+          <span class="project-highlight">50% less KV tensor memory in a synthetic two-head test</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/stefanind/llm-inference-01-cuda-sgemm" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">CUDA SGEMM Kernel Optimization</div>
+          <span class="project-lang">CUDA C++</span>
+        </div>
+        <div class="project-desc">
+          Optimized CUDA SGEMM with memory coalescing, shared-memory tiling, 2D thread-block tiling, and vectorized loads. Benchmarked FP32 4096 × 4096 matrix multiplication on an RTX 4070.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">245.9 → 9,709.3 GFLOP/s (39.5× vs. naive)</span>
+          <span class="project-highlight">558.88 → 14.16 ms per multiply</span>
+          <span class="project-highlight">44.0% of cuBLAS throughput</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/pytorch/pytorch/pull/201363" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">PyTorch TorchDynamo Contribution</div>
+          <span class="project-lang">Open Source</span>
+        </div>
+        <div class="project-desc">
+          Extended TorchDynamo’s bytecode handling to trace bytearray.rindex() through torch.compile and added regression tests.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">Merged into PyTorch in October 2026</span>
+          <span class="project-highlight">Pull request #201363</span>
+        </div>
+      </a>
 
       <a href="https://github.com/stefanind/stefanGPT" target="_blank" rel="noopener noreferrer" class="project-card">
         <div class="project-card-top">
@@ -592,21 +546,6 @@
           <span class="project-highlight">QLoRA fine-tuning on 7B model</span>
           <span class="project-highlight">RAG + vector knowledge base</span>
           <span class="project-highlight">Serverless GPU deployment</span>
-        </div>
-      </a>
-
-      <a href="https://github.com/stefanind/customer-support-agent" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">Customer Support Agent</div>
-          <span class="project-lang">LangGraph · RAG · Claude · SQLite</span>
-        </div>
-        <div class="project-desc">
-          Eval-driven customer-support agent with structured LLM routing, semantic retrieval over product documentation, and authenticated order lookups. Developed iteratively against realistic safety, privacy, routing, and regression scenarios.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">Agentic routing across RAG and order tools</span>
-          <span class="project-highlight">50-case product evaluation suite</span>
-          <span class="project-highlight">Authorization-aware customer data access</span>
         </div>
       </a>
 
@@ -624,61 +563,6 @@
         </div>
       </a>
 
-      <a href="https://github.com/stefanind/CUDA-SGEMM" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">CUDA SGEMM Kernel Optimization</div>
-          <span class="project-lang">CUDA C++</span>
-        </div>
-        <div class="project-desc">
-          Custom SGEMM kernels studying cuBLAS optimization strategies. Memory coalescing, shared-memory tiling, 2D thread block tiling, vectorized loads. Profiled with Nsight for bandwidth and occupancy.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">1.2% → 44% of cuBLAS performance</span>
-        </div>
-      </a>
-
-      <a href="https://github.com/stefanind/beginner-ML-deployment" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">ML Deployment System</div>
-          <span class="project-lang">FastAPI · MLflow · Docker · Prefect</span>
-        </div>
-        <div class="project-desc">
-          End-to-end ML deployment covering training, API serving, experiment tracking, containerization, monitoring, orchestration, load testing, and CI. FastAPI + scikit-learn + Prometheus + Locust + GitHub Actions.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">Full lifecycle management</span>
-          <span class="project-highlight">Observability + CI/CD</span>
-        </div>
-      </a>
-
-      <a href="https://github.com/stefanind/AI_paper_newsletter" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">AI Paper Newsletter</div>
-          <span class="project-lang">Python · Claude · SQL · Railway</span>
-        </div>
-        <div class="project-desc">
-          Automated AI research newsletter pipeline that discovers, ranks, summarizes, and emails high-signal papers from arXiv on a recurring schedule. Built with Claude Code and deployed on Railway.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">Agentic pipeline</span>
-          <span class="project-highlight">Railway deployment</span>
-        </div>
-      </a>
-
-      <a href="https://github.com/stefanind/World-Model-DreamerV3" target="_blank" rel="noopener noreferrer" class="project-card">
-        <div class="project-card-top">
-          <div class="project-name">DreamerV3 — World Model</div>
-          <span class="project-lang">PyTorch · WIP</span>
-        </div>
-        <div class="project-desc">
-          DreamerV3 implemented from scratch — a model-based RL agent that learns a world model via RSSM and trains entirely in imagination. Paused during grad school, resuming now.
-        </div>
-        <div class="project-highlights">
-          <span class="project-highlight">Model-based RL</span>
-          <span class="project-highlight">Active development</span>
-        </div>
-      </a>
-
     </div>
     <div style="margin-top: 1.5rem; text-align: center;">
       <a href="https://github.com/stefanind" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View all on GitHub →</a>
@@ -686,32 +570,45 @@
   </div>
 </section>
 
-<!-- ═══════════════════════════════════
-     WRITING
-     ═══════════════════════════════════ -->
-<section id="blog">
+<!-- RESEARCH -->
+<section id="research">
   <div class="container">
-    <p class="section-label">Writing</p>
-    <div class="post-list">
-      <a class="post-item" href="https://www.linkedin.com/pulse/why-good-experimental-design-requires-philosophical-thinking-indic-ym76c/" target="_blank" rel="noopener noreferrer">
-        <span class="post-date">Article</span>
-        <div>
-          <div class="post-title">Why Good Experimental Design Requires Philosophical Thinking</div>
-          <div class="post-excerpt">How rigorous experimentation depends on clear reasoning, careful assumptions, and knowing what a test can actually claim.</div>
+    <p class="section-label">Research</p>
+    <p class="research-intro">
+      Two independent research threads around small language models: one studies optimization priors and teacher-derived structure, while the other probes how model behavior depends on input context and dependency patterns.
+    </p>
+    <div class="research-grid">
+
+      <a href="https://github.com/stefanind/research-01-optimization-priors" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">Optimization Priors for Language Models</div>
+          <span class="project-lang">PyTorch · Distillation</span>
         </div>
-        <span class="post-tag">experimentation</span>
-      </a>
-      <a class="post-item" href="https://www.linkedin.com/pulse/psychological-benefit-philosophical-training-stefan-indic-qbdwc/" target="_blank" rel="noopener noreferrer">
-        <span class="post-date">Article</span>
-        <div>
-          <div class="post-title">The Psychological Benefit of Philosophical Training</div>
-          <div class="post-excerpt">A reflection on how philosophy builds ideological resilience.</div>
+        <div class="project-desc">
+          Tested whether teacher-derived representations improve small language model training. After 5,000 steps, three distillation methods finished within 0.0003 bits per byte of baseline while taking 1.9–2.6× as long to train.
         </div>
-        <span class="post-tag">reflection</span>
+        <div class="project-highlights">
+          <span class="project-highlight">17 iterative experiments</span>
+          <span class="project-highlight">17M and 48M parameter teachers</span>
+          <span class="project-highlight">Trained teachers on 8× H100 GPUs</span>
+        </div>
       </a>
-    </div>
-    <div class="blog-cta">
-      <p>// more writing coming soon</p>
+
+      <a href="https://github.com/stefanind/research-02-input-dependence" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">Residual Write Taxonomy in Language Models</div>
+          <span class="project-lang">TransformerLens</span>
+        </div>
+        <div class="project-desc">
+          Measured how transformer activations vary with input across four activation types. Used online aggregation to profile the checkpoints without increasing running-statistics storage with the number of input sequences.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">42 model checkpoints</span>
+          <span class="project-highlight">53.76 million token positions</span>
+          <span class="project-highlight">89–94% of activation coordinates varied with input</span>
+        </div>
+      </a>
+
     </div>
   </div>
 </section>
@@ -742,6 +639,36 @@
         <div style="font-size: 15px; color: var(--ink);">LLM Inference Lecture 2: KV Cache, Prefill vs Decode, GQA and MQA</div>
         <div style="font-family: var(--mono); font-size: 11px; color: var(--ink-faint);">youtube.com · detailed walkthrough with code</div>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     WRITING
+     ═══════════════════════════════════ -->
+<section id="blog">
+  <div class="container">
+    <p class="section-label">Writing</p>
+    <div class="post-list">
+      <a class="post-item" href="https://www.linkedin.com/pulse/why-good-experimental-design-requires-philosophical-thinking-indic-ym76c/" target="_blank" rel="noopener noreferrer">
+        <span class="post-date">Article</span>
+        <div>
+          <div class="post-title">Why Good Experimental Design Requires Philosophical Thinking</div>
+          <div class="post-excerpt">How rigorous experimentation depends on clear reasoning, careful assumptions, and knowing what a test can actually claim.</div>
+        </div>
+        <span class="post-tag">experimentation</span>
+      </a>
+      <a class="post-item" href="https://www.linkedin.com/pulse/psychological-benefit-philosophical-training-stefan-indic-qbdwc/" target="_blank" rel="noopener noreferrer">
+        <span class="post-date">Article</span>
+        <div>
+          <div class="post-title">The Psychological Benefit of Philosophical Training</div>
+          <div class="post-excerpt">A reflection on how philosophy builds ideological resilience.</div>
+        </div>
+        <span class="post-tag">reflection</span>
+      </a>
+    </div>
+    <div class="blog-cta">
+      <p>// more writing coming soon</p>
     </div>
   </div>
 </section>
@@ -835,7 +762,7 @@
   <div class="container">
     <p class="section-label">Contact</p>
     <p style="color: var(--ink-muted); margin-bottom: 2rem; max-width: 500px; font-size: 15px;">
-      Open to full-time MLE and applied AI roles in the US or remote.
+      Open to full-time inference and model optimization roles in the US or remote.
     </p>
     <div class="contact-grid">
       <a href="mailto:stefanindic@gmail.com" class="contact-card">
@@ -872,7 +799,7 @@
 
 <footer>
   <span>© 2026 Stefan Indic</span>
-  <span>seattle, wa · ml/ai engineer · open to work</span>
+  <span>seattle, wa · llm inference engineer · open to work</span>
 </footer>
 
 <script>
