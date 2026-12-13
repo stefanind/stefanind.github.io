@@ -462,6 +462,21 @@
     <p class="section-label">Projects</p>
     <div class="projects-grid">
 
+      <a href="https://github.com/stefanind/llm-inference-05-qwen-SLA-optimization" target="_blank" rel="noopener noreferrer" class="project-card">
+        <div class="project-card-top">
+          <div class="project-name">Qwen SLA Optimization</div>
+          <span class="project-lang">PyTorch · GPTQ</span>
+        </div>
+        <div class="project-desc">
+          Benchmarked mixed-precision GPTQ for Qwen2.5-0.5B on a single NVIDIA T4, measuring GPU-resident weight storage, WikiText-2 perplexity, and p95 inference latency against an FP16 baseline.
+        </div>
+        <div class="project-highlights">
+          <span class="project-highlight">942.29 → 382.58 MiB GPU-resident weights</span>
+          <span class="project-highlight">4.9% higher perplexity (within the 5% limit)</span>
+          <span class="project-highlight">p95 decode: 50.77 ms/token (30 ms/token target)</span>
+        </div>
+      </a>
+
       <a href="https://github.com/stefanind/llm-inference-02-inference-server" target="_blank" rel="noopener noreferrer" class="project-card">
         <div class="project-card-top">
           <div class="project-name">nano-vLLM Inference Server</div>
